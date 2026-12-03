@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-03",
+  "skills": [
+    {
+      "name": "find-skills",
+      "source": "vercel-labs/skills",
+      "files": [
+        {
+          "source_path": "skills/find-skills/SKILL.md",
+          "path": "skills/find-skills/SKILL.md",
+          "source_blob": "a41bdd074bb587afd861332cf2f473f3154de4d7",
+          "local_blob": "a41bdd074bb587afd861332cf2f473f3154de4d7"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/find-skills/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "rpg",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/genres/rpg/SKILL.md",
+          "path": "skills/rpg/SKILL.md",
+          "source_blob": "5bc9913945421621b2c9348500ab41cd9989e597",
+          "local_blob": "5bc9913945421621b2c9348500ab41cd9989e597"
+        },
+        {
+          "source_path": "skills/genres/rpg/references/stats-combat-quests.md",
+          "path": "skills/rpg/references/stats-combat-quests.md",
+          "source_blob": "94e6e9d45d62a17dc738adacc04320cd258b0efc",
+          "local_blob": "94e6e9d45d62a17dc738adacc04320cd258b0efc"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/rpg/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "dialogue-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/disciplines/dialogue-systems/SKILL.md",
+          "path": "skills/dialogue-systems/SKILL.md",
+          "source_blob": "f7532646b266159ff927afaf41ae38f522416edb",
+          "local_blob": "f7532646b266159ff927afaf41ae38f522416edb"
+        },
+        {
+          "source_path": "skills/disciplines/dialogue-systems/references/ink-and-yarn.md",
+          "path": "skills/dialogue-systems/references/ink-and-yarn.md",
+          "source_blob": "80b2a455aee890d5daf0b85d870f73af0299615b",
+          "local_blob": "80b2a455aee890d5daf0b85d870f73af0299615b"
+        },
+        {
+          "source_path": "skills/disciplines/dialogue-systems/references/runner.md",
+          "path": "skills/dialogue-systems/references/runner.md",
+          "source_blob": "eafe14283d0f47d6015e9b52accdb073168c8ffb",
+          "local_blob": "eafe14283d0f47d6015e9b52accdb073168c8ffb"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/dialogue-systems/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "game-ui-ux",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/disciplines/game-ui-ux/SKILL.md",
+          "path": "skills/game-ui-ux/SKILL.md",
+          "source_blob": "c1b5103e58870bc67300c0e51ba54aae59f82e1b",
+          "local_blob": "c1b5103e58870bc67300c0e51ba54aae59f82e1b"
+        },
+        {
+          "source_path": "skills/disciplines/game-ui-ux/references/layout-and-flow.md",
+          "path": "skills/game-ui-ux/references/layout-and-flow.md",
+          "source_blob": "024a83b6bbd4a938acfb316bece35f633f597cd6",
+          "local_blob": "024a83b6bbd4a938acfb316bece35f633f597cd6"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/game-ui-ux/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "prototype-fast",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/workflows/prototype-fast/SKILL.md",
+          "path": "skills/prototype-fast/SKILL.md",
+          "source_blob": "b552d85b0975a66f626a76ae3581480f5e57ed14",
+          "local_blob": "b552d85b0975a66f626a76ae3581480f5e57ed14"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/prototype-fast/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "game-docs",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/workflows/game-docs/SKILL.md",
+          "path": "skills/game-docs/SKILL.md",
+          "source_blob": "849f6e2fa5bbe10409b5a97fc06b71caa4f1ab9c",
+          "local_blob": "849f6e2fa5bbe10409b5a97fc06b71caa4f1ab9c"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/agents/openai.yaml",
+          "path": "skills/game-docs/agents/openai.yaml",
+          "source_blob": "a641d55e3b513d47fa28c61bfde0c12d5300277f",
+          "local_blob": "a641d55e3b513d47fa28c61bfde0c12d5300277f"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/references/architecture-template.md",
+          "path": "skills/game-docs/references/architecture-template.md",
+          "source_blob": "6f9fc8efb9bdb1dc1a2196f8fc72f429cb7f7e77",
+          "local_blob": "6f9fc8efb9bdb1dc1a2196f8fc72f429cb7f7e77"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/references/doc-rules.md",
+          "path": "skills/game-docs/references/doc-rules.md",
+          "source_blob": "ceccd244b1417bb7724e05e5ad70c9a4b3bc6586",
+          "local_blob": "ceccd244b1417bb7724e05e5ad70c9a4b3bc6586"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/references/feature-templates.md",
+          "path": "skills/game-docs/references/feature-templates.md",
+          "source_blob": "8006e9d28efb4fdfc8d1a96dae2a7eb2bb9ae6c0",
+          "local_blob": "8006e9d28efb4fdfc8d1a96dae2a7eb2bb9ae6c0"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/references/gdd-template.md",
+          "path": "skills/game-docs/references/gdd-template.md",
+          "source_blob": "c34bf67e38cce562baef493cac693226ece8f80f",
+          "local_blob": "c34bf67e38cce562baef493cac693226ece8f80f"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/references/workflow-modes.md",
+          "path": "skills/game-docs/references/workflow-modes.md",
+          "source_blob": "0840a6bc6ca68eaf9e98ce5dc34cf0dfab180a42",
+          "local_blob": "0840a6bc6ca68eaf9e98ce5dc34cf0dfab180a42"
+        },
+        {
+          "source_path": "skills/workflows/game-docs/scripts/check_docs.py",
+          "path": "skills/game-docs/scripts/check_docs.py",
+          "source_blob": "a39b70b4e409ffc593b9dcafe548b8a18103714c",
+          "local_blob": "a39b70b4e409ffc593b9dcafe548b8a18103714c"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/game-docs/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "create-game-assets",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/disciplines/create-game-assets/SKILL.md",
+          "path": "skills/create-game-assets/SKILL.md",
+          "source_blob": "c6217f52c1fa979a41d406630ad200728c78b97c",
+          "local_blob": "c6217f52c1fa979a41d406630ad200728c78b97c"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/agents/openai.yaml",
+          "path": "skills/create-game-assets/agents/openai.yaml",
+          "source_blob": "cba4fa772706ab7d0dac58426d47dc22d969926e",
+          "local_blob": "cba4fa772706ab7d0dac58426d47dc22d969926e"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/assets/art-direction-brief.md",
+          "path": "skills/create-game-assets/assets/art-direction-brief.md",
+          "source_blob": "faf39aea6196fcc9e97c6ea249da57f1149cd8eb",
+          "local_blob": "faf39aea6196fcc9e97c6ea249da57f1149cd8eb"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/assets/asset-manifest.json",
+          "path": "skills/create-game-assets/assets/asset-manifest.json",
+          "source_blob": "548ee4867df3f4a9d49a5134e18b0759d046fd7c",
+          "local_blob": "548ee4867df3f4a9d49a5134e18b0759d046fd7c"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/references/art-direction.md",
+          "path": "skills/create-game-assets/references/art-direction.md",
+          "source_blob": "3cc0543a7f5d58805ff03d133a3881a66e67b21b",
+          "local_blob": "3cc0543a7f5d58805ff03d133a3881a66e67b21b"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/references/provenance.md",
+          "path": "skills/create-game-assets/references/provenance.md",
+          "source_blob": "a62a0d2a1fe7e14ab57a6487b332ca5f190f8770",
+          "local_blob": "a62a0d2a1fe7e14ab57a6487b332ca5f190f8770"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/references/raster-pipeline.md",
+          "path": "skills/create-game-assets/references/raster-pipeline.md",
+          "source_blob": "b3847203522812b119f1094c0421f38fb55e1e72",
+          "local_blob": "b3847203522812b119f1094c0421f38fb55e1e72"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/references/three-d-pipeline.md",
+          "path": "skills/create-game-assets/references/three-d-pipeline.md",
+          "source_blob": "2ea07a3a9b5395aa58542c15bd1b623fe4a4c1d1",
+          "local_blob": "2ea07a3a9b5395aa58542c15bd1b623fe4a4c1d1"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/scripts/asset_report.py",
+          "path": "skills/create-game-assets/scripts/asset_report.py",
+          "source_blob": "55277537cc260e9c541d11fb6825472c28794f46",
+          "local_blob": "55277537cc260e9c541d11fb6825472c28794f46"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/scripts/build_preview_sheet.py",
+          "path": "skills/create-game-assets/scripts/build_preview_sheet.py",
+          "source_blob": "de7c5f6826870788558079065dc7bfb0dba872c4",
+          "local_blob": "de7c5f6826870788558079065dc7bfb0dba872c4"
+        },
+        {
+          "source_path": "skills/disciplines/create-game-assets/scripts/requirements.txt",
+          "path": "skills/create-game-assets/scripts/requirements.txt",
+          "source_blob": "7b8376b4b2b25afe71534d694f72004cb66ca220",
+          "local_blob": "7b8376b4b2b25afe71534d694f72004cb66ca220"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/create-game-assets/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "game-feel",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/disciplines/game-feel/SKILL.md",
+          "path": "skills/game-feel/SKILL.md",
+          "source_blob": "2dd1df236afdf076b75efea8ee27bd286915f655",
+          "local_blob": "2dd1df236afdf076b75efea8ee27bd286915f655"
+        },
+        {
+          "source_path": "skills/disciplines/game-feel/references/feedback-recipes.md",
+          "path": "skills/game-feel/references/feedback-recipes.md",
+          "source_blob": "2167a37ed7c5e2c3ac34a0313ed494ef170a066d",
+          "local_blob": "2167a37ed7c5e2c3ac34a0313ed494ef170a066d"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/game-feel/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "save-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/disciplines/save-systems/SKILL.md",
+          "path": "skills/save-systems/SKILL.md",
+          "source_blob": "f01f75fe536802f5093aa707b3115042b8d0a654",
+          "local_blob": "f01f75fe536802f5093aa707b3115042b8d0a654"
+        },
+        {
+          "source_path": "skills/disciplines/save-systems/references/versioning-and-migration.md",
+          "path": "skills/save-systems/references/versioning-and-migration.md",
+          "source_blob": "84ff706bbf6cd60e500502a6b65b75db743a6570",
+          "local_blob": "84ff706bbf6cd60e500502a6b65b75db743a6570"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/save-systems/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "visual-novel",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "files": [
+        {
+          "source_path": "skills/genres/visual-novel/SKILL.md",
+          "path": "skills/visual-novel/SKILL.md",
+          "source_blob": "46e40d2a82a22892686f0d15cde4b246e7ddc734",
+          "local_blob": "46e40d2a82a22892686f0d15cde4b246e7ddc734"
+        },
+        {
+          "source_path": "skills/genres/visual-novel/references/script-and-flow.md",
+          "path": "skills/visual-novel/references/script-and-flow.md",
+          "source_blob": "43d9ee42c575db3948e8142d2340b310fd2fc9a9",
+          "local_blob": "43d9ee42c575db3948e8142d2340b310fd2fc9a9"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/visual-novel/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "pixel-art-sprites",
+      "source": "omer-metin/skills-for-antigravity",
+      "files": [
+        {
+          "source_path": "skills/pixel-art-sprites/SKILL.md",
+          "path": "skills/pixel-art-sprites/SKILL.md",
+          "source_blob": "14270824836cf235f3ad385baa51ac66dc6cb106",
+          "local_blob": "14270824836cf235f3ad385baa51ac66dc6cb106"
+        },
+        {
+          "source_path": "skills/pixel-art-sprites/references/patterns.md",
+          "path": "skills/pixel-art-sprites/references/patterns.md",
+          "source_blob": "9f4840d482ae6c07b1f4cedc2aab69733c99f45e",
+          "local_blob": "9f4840d482ae6c07b1f4cedc2aab69733c99f45e"
+        },
+        {
+          "source_path": "skills/pixel-art-sprites/references/sharp_edges.md",
+          "path": "skills/pixel-art-sprites/references/sharp_edges.md",
+          "source_blob": "02e380dc7e54ddd77f7227f8c24128c2449e8fd7",
+          "local_blob": "02e380dc7e54ddd77f7227f8c24128c2449e8fd7"
+        },
+        {
+          "source_path": "skills/pixel-art-sprites/references/validations.md",
+          "path": "skills/pixel-art-sprites/references/validations.md",
+          "source_blob": "0fd041ebbb3826074f87e7865f9fb77b84416bc4",
+          "local_blob": "0fd041ebbb3826074f87e7865f9fb77b84416bc4"
+        }
+      ],
+      "status": "available-manual-read",
+      "entrypoint": "skills/pixel-art-sprites/SKILL.md",
+      "execution": "not runtime tested; separate approval required"
+    }
+  ],
+  "licenses": [
+    "licenses/vercel-labs-LICENSE",
+    "licenses/gamedev-LICENSE",
+    "licenses/gamedev-NOTICE",
+    "licenses/omer-metin-LICENSE"
+  ]
+}

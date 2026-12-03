@@ -1,0 +1,3 @@
+# TRPG collection
+Planning: game-docs, rpg, dialogue-systems. Prototype: prototype-fast, game-ui-ux, game-feel. Progress and narrative: save-systems, visual-novel. Art: pixel-art-sprites, create-game-assets. Discovery: find-skills.
+User confirmed four visual references as desired directions: Pokémon GBA-style top-down exploration, Eastward-style detailed pixel environments, VA-11 Hall-A-style pixel narrative presentation, Papers, Please-style administrative simulation. Use original assets, not copied game sprites. Pixel art is the baseline; resolution, palette, camera, engine and final mix remain open. No paid external asset service selected.

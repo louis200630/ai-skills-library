@@ -1,0 +1,4 @@
+# Usage
+ChatGPT or another connected model: ask it to read registry.json, AGENTS.md and the relevant skill directory in this private repository, then apply the guidance. GitHub access is required. This is not native ChatGPT skill installation.
+On your own machine, authenticate GitHub, clone the repository, inspect it, then use `npx skills add ./ai-skills-library --skill find-skills -a codex -a claude-code` from the parent directory (verify CLI support/version first). Select other skills individually. No global installation by default. Scripts and dependencies require separate review. Do not use shared computers for credentials.
+Management: list registry; add after source/license review; update via diff and approval; disable via status; delete via commit after confirmation; restore from Git history; download ZIP or clone for backup. Record each change in CHANGELOG.md and registry.json. Avoid auto-updates.

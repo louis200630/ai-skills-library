@@ -328,12 +328,752 @@
       "status": "available-manual-read",
       "entrypoint": "skills/pixel-art-sprites/SKILL.md",
       "execution": "not runtime tested; separate approval required"
+    },
+    {
+      "name": "camera-systems",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "source_tree": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "status": "available-manual-read",
+      "entrypoint": "skills/camera-systems/SKILL.md",
+      "upstream_entrypoint": "skills/disciplines/camera-systems/SKILL.md",
+      "files": [
+        {
+          "path": "skills/camera-systems/SKILL.md",
+          "local_blob": "444bea00be334631eba34b8c086376c66295a701",
+          "source_path": "skills/disciplines/camera-systems/SKILL.md",
+          "source_blob": "444bea00be334631eba34b8c086376c66295a701"
+        },
+        {
+          "path": "skills/camera-systems/references/follow-and-framing.md",
+          "local_blob": "c7d414c0563ee054ce6543b47a5d7dd18005ab9f",
+          "source_path": "skills/disciplines/camera-systems/references/follow-and-framing.md",
+          "source_blob": "c7d414c0563ee054ce6543b47a5d7dd18005ab9f"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/disciplines/camera-systems/SKILL.md",
+          "sha": "444bea00be334631eba34b8c086376c66295a701"
+        },
+        {
+          "path": "skills/disciplines/camera-systems/references/follow-and-framing.md",
+          "sha": "c7d414c0563ee054ce6543b47a5d7dd18005ab9f"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "level-design",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "source_tree": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "status": "available-manual-read",
+      "entrypoint": "skills/level-design/SKILL.md",
+      "upstream_entrypoint": "skills/disciplines/level-design/SKILL.md",
+      "files": [
+        {
+          "path": "skills/level-design/SKILL.md",
+          "local_blob": "1dcab88bfed9a7aeb0bc7afa672b1e0c394261bb",
+          "source_path": "skills/disciplines/level-design/SKILL.md",
+          "source_blob": "1dcab88bfed9a7aeb0bc7afa672b1e0c394261bb"
+        },
+        {
+          "path": "skills/level-design/references/pacing-and-flow.md",
+          "local_blob": "f552854cae34659e233ce9edaea7ac6072317862",
+          "source_path": "skills/disciplines/level-design/references/pacing-and-flow.md",
+          "source_blob": "f552854cae34659e233ce9edaea7ac6072317862"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/disciplines/level-design/SKILL.md",
+          "sha": "1dcab88bfed9a7aeb0bc7afa672b1e0c394261bb"
+        },
+        {
+          "path": "skills/disciplines/level-design/references/pacing-and-flow.md",
+          "sha": "f552854cae34659e233ce9edaea7ac6072317862"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "audio-design",
+      "source": "gamedev-skills/awesome-gamedev-agent-skills",
+      "source_tree": "93d39af1870675611f2542b4aa417cd42b2314a0",
+      "status": "available-manual-read",
+      "entrypoint": "skills/audio-design/SKILL.md",
+      "upstream_entrypoint": "skills/disciplines/audio-design/SKILL.md",
+      "files": [
+        {
+          "path": "skills/audio-design/SKILL.md",
+          "local_blob": "d5d70e7e4b512913956b233972225d360219a5ff",
+          "source_path": "skills/disciplines/audio-design/SKILL.md",
+          "source_blob": "d5d70e7e4b512913956b233972225d360219a5ff"
+        },
+        {
+          "path": "skills/audio-design/references/adaptive-music.md",
+          "local_blob": "29df404ec13b0e75778690d9d568b48cfaab7238",
+          "source_path": "skills/disciplines/audio-design/references/adaptive-music.md",
+          "source_blob": "29df404ec13b0e75778690d9d568b48cfaab7238"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/disciplines/audio-design/SKILL.md",
+          "sha": "d5d70e7e4b512913956b233972225d360219a5ff"
+        },
+        {
+          "path": "skills/disciplines/audio-design/references/adaptive-music.md",
+          "sha": "29df404ec13b0e75778690d9d568b48cfaab7238"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "animation-principles",
+      "source": "iart-ai/motion-design-skills",
+      "source_tree": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "status": "available-manual-read",
+      "entrypoint": "skills/animation-principles/SKILL.md",
+      "upstream_entrypoint": "skills/animation-principles/SKILL.md",
+      "files": [
+        {
+          "path": "skills/animation-principles/SKILL.md",
+          "local_blob": "7234e0e4f64d4fbfb67eb56626b379c3a2eb584f",
+          "source_path": "skills/animation-principles/SKILL.md",
+          "source_blob": "7234e0e4f64d4fbfb67eb56626b379c3a2eb584f"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-curves.md",
+          "local_blob": "84834be6ab67d861d48d4ed9a52b9e58c34ac59e",
+          "source_path": "skills/animation-principles/references/easing-curves.md",
+          "source_blob": "84834be6ab67d861d48d4ed9a52b9e58c34ac59e"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-graph-editor.md",
+          "local_blob": "63eee854bdee2ff3562db17fe7a623c5faca7ca5",
+          "source_path": "skills/animation-principles/references/easing-graph-editor.md",
+          "source_blob": "63eee854bdee2ff3562db17fe7a623c5faca7ca5"
+        },
+        {
+          "path": "skills/animation-principles/references/twelve-principles.md",
+          "local_blob": "86a539cbddac5d851de3f1ac12f4927475f5c327",
+          "source_path": "skills/animation-principles/references/twelve-principles.md",
+          "source_blob": "86a539cbddac5d851de3f1ac12f4927475f5c327"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/animation-principles/README.md",
+          "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+        },
+        {
+          "path": "skills/animation-principles/SKILL.md",
+          "sha": "7234e0e4f64d4fbfb67eb56626b379c3a2eb584f"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-curves.md",
+          "sha": "84834be6ab67d861d48d4ed9a52b9e58c34ac59e"
+        },
+        {
+          "path": "skills/animation-principles/references/easing-graph-editor.md",
+          "sha": "63eee854bdee2ff3562db17fe7a623c5faca7ca5"
+        },
+        {
+          "path": "skills/animation-principles/references/twelve-principles.md",
+          "sha": "86a539cbddac5d851de3f1ac12f4927475f5c327"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "cinematography",
+      "source": "fal-ai-community/skills",
+      "source_tree": "ca79376d624d244e601f9182fa80b5bf66efec9c",
+      "status": "available-manual-theory-only",
+      "entrypoint": "skills/cinematography/SKILL.md",
+      "upstream_entrypoint": "skills/cinematography/SKILL.md",
+      "files": [
+        {
+          "path": "skills/cinematography/SKILL.md",
+          "local_blob": "6fdbf93ce99ee89233421626804f51bf246bea0c",
+          "source_path": "skills/cinematography/SKILL.md",
+          "source_blob": "6fdbf93ce99ee89233421626804f51bf246bea0c"
+        },
+        {
+          "path": "skills/cinematography/references/examples.md",
+          "local_blob": "6a43c959d5af0b12025443a99853b3764c044a8b",
+          "source_path": "skills/cinematography/references/examples.md",
+          "source_blob": "6a43c959d5af0b12025443a99853b3764c044a8b"
+        },
+        {
+          "path": "skills/cinematography/references/lighting-lens-color.md",
+          "local_blob": "5be613649a93d73b9f784b68b31ffe0530ef90ac",
+          "source_path": "skills/cinematography/references/lighting-lens-color.md",
+          "source_blob": "5be613649a93d73b9f784b68b31ffe0530ef90ac"
+        },
+        {
+          "path": "skills/cinematography/references/shot-language.md",
+          "local_blob": "28bc9b34cce25906ce2e4e6bc2a87044fd90d8c0",
+          "source_path": "skills/cinematography/references/shot-language.md",
+          "source_blob": "28bc9b34cce25906ce2e4e6bc2a87044fd90d8c0"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/cinematography/SKILL.md",
+          "sha": "6fdbf93ce99ee89233421626804f51bf246bea0c"
+        },
+        {
+          "path": "skills/cinematography/references/examples.md",
+          "sha": "6a43c959d5af0b12025443a99853b3764c044a8b"
+        },
+        {
+          "path": "skills/cinematography/references/lighting-lens-color.md",
+          "sha": "5be613649a93d73b9f784b68b31ffe0530ef90ac"
+        },
+        {
+          "path": "skills/cinematography/references/shot-language.md",
+          "sha": "28bc9b34cce25906ce2e4e6bc2a87044fd90d8c0"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "filmmaker",
+      "source": "dylantarre/animation-principles",
+      "source_tree": "83597134ba8ff59838270f94d7ac7282ffa3b54d",
+      "status": "available-manual-read",
+      "entrypoint": "skills/filmmaker/SKILL.md",
+      "upstream_entrypoint": "skills/03-by-role-persona/filmmaker/SKILL.md",
+      "files": [
+        {
+          "path": "skills/filmmaker/SKILL.md",
+          "local_blob": "ef01002fe7dead0fe8078de64725eef58ff78b84",
+          "source_path": "skills/03-by-role-persona/filmmaker/SKILL.md",
+          "source_blob": "ef01002fe7dead0fe8078de64725eef58ff78b84"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": "skills/03-by-role-persona/filmmaker/SKILL.md",
+          "sha": "ef01002fe7dead0fe8078de64725eef58ff78b84"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval."
+    },
+    {
+      "name": "impeccable",
+      "source": "pbakaus/impeccable",
+      "source_tree": "85c3eeb74b44bf31aa9a3e88f29d92eb166b41c1",
+      "status": "partial-manual-reference",
+      "entrypoint": "skills/impeccable/SKILL.md",
+      "upstream_entrypoint": ".agents/skills/impeccable/SKILL.md",
+      "files": [
+        {
+          "path": "skills/impeccable/SKILL.md",
+          "local_blob": "082a05163636913a90babf6d3570075bcb0431a7",
+          "source_path": ".agents/skills/impeccable/SKILL.md",
+          "source_blob": "082a05163636913a90babf6d3570075bcb0431a7"
+        },
+        {
+          "path": "skills/impeccable/reference/adapt.md",
+          "local_blob": "3719b7fd242d1a152c94975bce5a0dca6a964986",
+          "source_path": ".agents/skills/impeccable/reference/adapt.md",
+          "source_blob": "3719b7fd242d1a152c94975bce5a0dca6a964986"
+        },
+        {
+          "path": "skills/impeccable/reference/animate.md",
+          "local_blob": "67b29b17ec283febad6d0f2930c180844072c4fe",
+          "source_path": ".agents/skills/impeccable/reference/animate.md",
+          "source_blob": "67b29b17ec283febad6d0f2930c180844072c4fe"
+        },
+        {
+          "path": "skills/impeccable/reference/audit.md",
+          "local_blob": "7907745231b60dceadeac838761787a69d5f0008",
+          "source_path": ".agents/skills/impeccable/reference/audit.md",
+          "source_blob": "7907745231b60dceadeac838761787a69d5f0008"
+        },
+        {
+          "path": "skills/impeccable/reference/bolder.md",
+          "local_blob": "c11a146b502cb46f6d5ad3f11ba0f6ff75c0e4d7",
+          "source_path": ".agents/skills/impeccable/reference/bolder.md",
+          "source_blob": "c11a146b502cb46f6d5ad3f11ba0f6ff75c0e4d7"
+        },
+        {
+          "path": "skills/impeccable/reference/colorize.md",
+          "local_blob": "02fa661efac9229d6e869a20ef8ee928d4b986a0",
+          "source_path": ".agents/skills/impeccable/reference/colorize.md",
+          "source_blob": "02fa661efac9229d6e869a20ef8ee928d4b986a0"
+        },
+        {
+          "path": "skills/impeccable/reference/craft-floor.md",
+          "local_blob": "53e42cc76b6c7d7df7a524f550802296294c669e",
+          "source_path": ".agents/skills/impeccable/reference/craft-floor.md",
+          "source_blob": "53e42cc76b6c7d7df7a524f550802296294c669e"
+        },
+        {
+          "path": "skills/impeccable/reference/critique-rubric.md",
+          "local_blob": "525c60a3ba8b3edbcbcf1fb0de1104eb8168d2cf",
+          "source_path": ".agents/skills/impeccable/reference/critique-rubric.md",
+          "source_blob": "525c60a3ba8b3edbcbcf1fb0de1104eb8168d2cf"
+        },
+        {
+          "path": "skills/impeccable/reference/critique.md",
+          "local_blob": "df8d33192130e11e2abfe627861912950a6d102d",
+          "source_path": ".agents/skills/impeccable/reference/critique.md",
+          "source_blob": "df8d33192130e11e2abfe627861912950a6d102d"
+        },
+        {
+          "path": "skills/impeccable/reference/document.md",
+          "local_blob": "d9300bf2934eeb5197ed7532320664b738617d26",
+          "source_path": ".agents/skills/impeccable/reference/document.md",
+          "source_blob": "d9300bf2934eeb5197ed7532320664b738617d26"
+        },
+        {
+          "path": "skills/impeccable/reference/layout.md",
+          "local_blob": "aa547c742fc373bc459bdbb7977683441aa48ec0",
+          "source_path": ".agents/skills/impeccable/reference/layout.md",
+          "source_blob": "aa547c742fc373bc459bdbb7977683441aa48ec0"
+        },
+        {
+          "path": "skills/impeccable/reference/mode-operate.md",
+          "local_blob": "833775ba85f03bf65a4c1b23e39192f7653414e6",
+          "source_path": ".agents/skills/impeccable/reference/mode-operate.md",
+          "source_blob": "833775ba85f03bf65a4c1b23e39192f7653414e6"
+        },
+        {
+          "path": "skills/impeccable/reference/mode-persuade.md",
+          "local_blob": "9c152d67064fb8453a7eaa89de20c35fc115b085",
+          "source_path": ".agents/skills/impeccable/reference/mode-persuade.md",
+          "source_blob": "9c152d67064fb8453a7eaa89de20c35fc115b085"
+        },
+        {
+          "path": "skills/impeccable/reference/mode-read.md",
+          "local_blob": "b30c4c9139e3094bd35c60738decb6109326153f",
+          "source_path": ".agents/skills/impeccable/reference/mode-read.md",
+          "source_blob": "b30c4c9139e3094bd35c60738decb6109326153f"
+        },
+        {
+          "path": "skills/impeccable/reference/new-work-world.md",
+          "local_blob": "40196d4a8cb89f3026b27e7a834c5cf8fd34c393",
+          "source_path": ".agents/skills/impeccable/reference/new-work-world.md",
+          "source_blob": "40196d4a8cb89f3026b27e7a834c5cf8fd34c393"
+        },
+        {
+          "path": "skills/impeccable/reference/new-work.md",
+          "local_blob": "fe0a8183d00a8ff8861593b66117a6d68f002699",
+          "source_path": ".agents/skills/impeccable/reference/new-work.md",
+          "source_blob": "fe0a8183d00a8ff8861593b66117a6d68f002699"
+        },
+        {
+          "path": "skills/impeccable/reference/polish.md",
+          "local_blob": "febfa398009edcc39cbda80d4aad8ba8d008795b",
+          "source_path": ".agents/skills/impeccable/reference/polish.md",
+          "source_blob": "febfa398009edcc39cbda80d4aad8ba8d008795b"
+        },
+        {
+          "path": "skills/impeccable/reference/quieter.md",
+          "local_blob": "2c22e505657e0d2674e1334a09008d9a106202ac",
+          "source_path": ".agents/skills/impeccable/reference/quieter.md",
+          "source_blob": "2c22e505657e0d2674e1334a09008d9a106202ac"
+        },
+        {
+          "path": "skills/impeccable/reference/routing.md",
+          "local_blob": "21c12a626e7ef084fa6ed5d03b93b91e3eb122ce",
+          "source_path": ".agents/skills/impeccable/reference/routing.md",
+          "source_blob": "21c12a626e7ef084fa6ed5d03b93b91e3eb122ce"
+        },
+        {
+          "path": "skills/impeccable/reference/shape.md",
+          "local_blob": "90a74ae813331cbce8fff6beb498ced77970fadf",
+          "source_path": ".agents/skills/impeccable/reference/shape.md",
+          "source_blob": "90a74ae813331cbce8fff6beb498ced77970fadf"
+        },
+        {
+          "path": "skills/impeccable/reference/typeset.md",
+          "local_blob": "9f3dd3edca415dfe64dbfca841543dfb527bbdd2",
+          "source_path": ".agents/skills/impeccable/reference/typeset.md",
+          "source_blob": "9f3dd3edca415dfe64dbfca841543dfb527bbdd2"
+        }
+      ],
+      "upstream_files": [
+        {
+          "path": ".agents/skills/impeccable/SKILL.md",
+          "sha": "082a05163636913a90babf6d3570075bcb0431a7"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_asset_producer.toml",
+          "sha": "91eeca4cce0e62881149b094e758f814510649c3"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_documenter.toml",
+          "sha": "0c1be0dfad35b4d4c0bea34b63f525590dda44c5"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_finish_reviewer.toml",
+          "sha": "1df7ae22fcf123dbcd04ba2077dc134dc6590145"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_manual_edit_applier.toml",
+          "sha": "ae18e0742b1d0a2ca0d950407e53c36294ce2af2"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_motion_reviewer.toml",
+          "sha": "12c2c483aa54d372bb30e9a9e78edfc646b4e3b8"
+        },
+        {
+          "path": ".agents/skills/impeccable/agents/openai.yaml",
+          "sha": "e86d8a955ee9527dc9acfa70ded41f8c54aea435"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/adapt.md",
+          "sha": "3719b7fd242d1a152c94975bce5a0dca6a964986"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/adapt.native.md",
+          "sha": "435c40a6f416809d88cef92c09f0331c65fddec8"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/android.md",
+          "sha": "32a5cf7ccfd78afe659f10f80cca6bbb3ef7de69"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/animate.md",
+          "sha": "67b29b17ec283febad6d0f2930c180844072c4fe"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/audit.md",
+          "sha": "7907745231b60dceadeac838761787a69d5f0008"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/audit.native.md",
+          "sha": "ae5aaed56aac81219bdd82a3a61b67f798017245"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/bolder.md",
+          "sha": "c11a146b502cb46f6d5ad3f11ba0f6ff75c0e4d7"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/clarify.md",
+          "sha": "4506a31c95e02b2ad918367a0ef4461643d51532"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/colorize.md",
+          "sha": "02fa661efac9229d6e869a20ef8ee928d4b986a0"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/component-review.md",
+          "sha": "a3c35c92999ecde66f53c96fb287d8adaa0e17f3"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/craft-floor.md",
+          "sha": "53e42cc76b6c7d7df7a524f550802296294c669e"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/craft.md",
+          "sha": "dbbc9402c07cdab21f2b6eb69279b8435fecfd7f"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/critique-rubric.md",
+          "sha": "525c60a3ba8b3edbcbcf1fb0de1104eb8168d2cf"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/critique.md",
+          "sha": "df8d33192130e11e2abfe627861912950a6d102d"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/degraded/asset-producer.md",
+          "sha": "a7c26afe2ceba0cbcfb7c7092e183b26f0b6af81"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/degraded/documenter.md",
+          "sha": "2090bd8b11bd51abd6fa37846404986fc886a1d4"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/degraded/finish-reviewer.md",
+          "sha": "ebe8cd18263e3acd8de640081ef444f682504ca7"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/degraded/manual-edit-applier.md",
+          "sha": "7f2bdb65d1c708e32c56b6dd3c2695208692a901"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/degraded/motion-reviewer.md",
+          "sha": "422b5c0b7effd6ad285a3404989dc907ca4a519c"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/delight.md",
+          "sha": "60a8e83ee48d50901acfa886d3ec4bc72b40ec6f"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/distill.md",
+          "sha": "c667ade7a9b1abc7418d4ee983757a61d5d9317d"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/doctor.md",
+          "sha": "79e00980ec015e1bea282eb51e75ace75f1d7842"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/document.md",
+          "sha": "d9300bf2934eeb5197ed7532320664b738617d26"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/extract.md",
+          "sha": "7c9d009c5a573dd15332b4431f6f0044374d25b7"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/foundations.md",
+          "sha": "16d609e95b4556be96347413f68124d46628bc93"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/generate.md",
+          "sha": "c8e4625fd46ee25dbe9f9c4d4e485cb8fddfe35f"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/harden.md",
+          "sha": "894f06127525ae2d802e4d73c345031e6076a68f"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/hooks.md",
+          "sha": "bd2f43f510f944bddc71b61848d4292a352181e9"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/init.md",
+          "sha": "4ea4b2980591a308ab53a533b3b3b29b7ae615ff"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/ios.md",
+          "sha": "c6244dfe32176e5718d86211b7d1eb5601eb0860"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/layout.md",
+          "sha": "aa547c742fc373bc459bdbb7977683441aa48ec0"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/live-setup.md",
+          "sha": "24620f869c77e14f25015a056f6c439749f8a4bb"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/live.md",
+          "sha": "2007b012510408ec920738ddc1a86de3e21f5131"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/mode-operate.md",
+          "sha": "833775ba85f03bf65a4c1b23e39192f7653414e6"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/mode-persuade.md",
+          "sha": "9c152d67064fb8453a7eaa89de20c35fc115b085"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/mode-read.md",
+          "sha": "b30c4c9139e3094bd35c60738decb6109326153f"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/new-work-comp.md",
+          "sha": "7d485498321d27c8097f56b340a7ada3bf54dae9"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/new-work-world.md",
+          "sha": "40196d4a8cb89f3026b27e7a834c5cf8fd34c393"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/new-work.md",
+          "sha": "fe0a8183d00a8ff8861593b66117a6d68f002699"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/onboard.md",
+          "sha": "f53ed67d710adf3e8a29f7ac2bb55ede6abe2d45"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/operate.md",
+          "sha": "524f2c3ae9fa497284e9699f3ca5320cce5d05cf"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/optimize.md",
+          "sha": "a4e55099ff738571c1fc46c66f27b015dc05339e"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/overdrive.md",
+          "sha": "4ac7f17fc7d3a96a08e12d6e915e2108b8fedda5"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/polish.md",
+          "sha": "febfa398009edcc39cbda80d4aad8ba8d008795b"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/quieter.md",
+          "sha": "2c22e505657e0d2674e1334a09008d9a106202ac"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/region-map.md",
+          "sha": "7b7685cf59a7ee8fa9361d4f0b986ec0ba5b48ad"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/routing.md",
+          "sha": "21c12a626e7ef084fa6ed5d03b93b91e3eb122ce"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/shape.md",
+          "sha": "90a74ae813331cbce8fff6beb498ced77970fadf"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/typeset.md",
+          "sha": "9f3dd3edca415dfe64dbfca841543dfb527bbdd2"
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/visualize.md",
+          "sha": "3c84a93878e6150ef409501552acc83bfb13ceca"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/VERSION",
+          "sha": "a52e041663fd7fe897029a3c7badb9274660f1b8"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/command-metadata.json",
+          "sha": "4686bb6deea643493198bff1369bc2958b3909a7"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/data/font-index-failures.json",
+          "sha": "1aca67220413ef163570c75405b444d7a27a32be"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/data/font-index.json",
+          "sha": "9d2029971df232a72ff6584d264c104490521742"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/engine-checksums.txt",
+          "sha": "fc750339d23aca3c06e7b5ce3cd7f474a298e68f"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/impeccable",
+          "sha": "5e6217e90ecf4ebabd2ec69c80a80493a863c9fa"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/impeccable.cmd",
+          "sha": "ad1f899f693e794909297096bfde39b68e9fc9ff"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/live-browser-dom.js",
+          "sha": "ef1ca8928111080ddb923da14c7827b7396a9e62"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/live-browser-ignores.js",
+          "sha": "1a2912e57a3b2b10a0d961b5dfe568253133fe53"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/live-browser-session.js",
+          "sha": "6871770720d3dd7a284c545e20b97b613635f36f"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/live-browser.js",
+          "sha": "fe1a0133ec455ba8613ff3115df45a7d65c51c4d"
+        },
+        {
+          "path": ".agents/skills/impeccable/scripts/modern-screenshot.umd.js",
+          "sha": "a9c5208f6b141d3bafdb8eb843d6fcbdcf23e370"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval.",
+      "version": "4.13.1",
+      "security": "public audit 1 pass / 2 warns; no launcher, hooks, binaries or scripts archived"
     }
   ],
   "licenses": [
     "licenses/vercel-labs-LICENSE",
     "licenses/gamedev-LICENSE",
     "licenses/gamedev-NOTICE",
-    "licenses/omer-metin-LICENSE"
+    "licenses/omer-metin-LICENSE",
+    "licenses/iart-motion-LICENSE",
+    "licenses/dylantarre-LICENSE",
+    "licenses/fal-ai-LICENSE",
+    "licenses/impeccable-LICENSE",
+    "licenses/impeccable-NOTICE.md"
+  ],
+  "candidates": [
+    {
+      "name": "sw-story-structure",
+      "source": "jtydhr88/screenwriting-skills",
+      "source_tree": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "status": "upstream-reference-only",
+      "entrypoint": null,
+      "upstream_entrypoint": "plugins/screenwriting/skills/sw-story-structure/SKILL.md",
+      "files": [],
+      "upstream_files": [
+        {
+          "path": "plugins/screenwriting/skills/sw-story-structure/SKILL.md",
+          "sha": "370dcafa3cca2ae54bfef78fa8f563e4eeb7aa93"
+        },
+        {
+          "path": "plugins/screenwriting/skills/sw-story-structure/reference.md",
+          "sha": "a871e3bda52be44fef36a45651c5ca92f2dfb4e3"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval.",
+      "reason": "Upstream NOTICE excludes third-party quotations and translations from MIT; read source directly, do not mirror quoted works. Individual audit not fully verified for scene-craft and character-conflict."
+    },
+    {
+      "name": "sw-scene-craft",
+      "source": "jtydhr88/screenwriting-skills",
+      "source_tree": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "status": "upstream-reference-only",
+      "entrypoint": null,
+      "upstream_entrypoint": "plugins/screenwriting/skills/sw-scene-craft/SKILL.md",
+      "files": [],
+      "upstream_files": [
+        {
+          "path": "plugins/screenwriting/skills/sw-scene-craft/SKILL.md",
+          "sha": "acf82e41fedfdfdaaa6ccf8282a0fa53fb6a5c73"
+        },
+        {
+          "path": "plugins/screenwriting/skills/sw-scene-craft/reference.md",
+          "sha": "66298245412684fc836db59a2f189a5c9508653b"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval.",
+      "reason": "Upstream NOTICE excludes third-party quotations and translations from MIT; read source directly, do not mirror quoted works. Individual audit not fully verified for scene-craft and character-conflict."
+    },
+    {
+      "name": "sw-character-conflict",
+      "source": "jtydhr88/screenwriting-skills",
+      "source_tree": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "status": "upstream-reference-only",
+      "entrypoint": null,
+      "upstream_entrypoint": "plugins/screenwriting/skills/sw-character-conflict/SKILL.md",
+      "files": [],
+      "upstream_files": [
+        {
+          "path": "plugins/screenwriting/skills/sw-character-conflict/SKILL.md",
+          "sha": "92f849d6628ac5bd88bfecb664fd9d873a97c2ca"
+        },
+        {
+          "path": "plugins/screenwriting/skills/sw-character-conflict/reference.md",
+          "sha": "096bd4f4864822c1c76b0622bc2e41e83d6a79f1"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval.",
+      "reason": "Upstream NOTICE excludes third-party quotations and translations from MIT; read source directly, do not mirror quoted works. Individual audit not fully verified for scene-craft and character-conflict."
+    },
+    {
+      "name": "sw-dialogue",
+      "source": "jtydhr88/screenwriting-skills",
+      "source_tree": "81110874ee98d4415f86efb8310e06b0e778e2d9",
+      "status": "upstream-reference-only",
+      "entrypoint": null,
+      "upstream_entrypoint": "plugins/screenwriting/skills/sw-dialogue/SKILL.md",
+      "files": [],
+      "upstream_files": [
+        {
+          "path": "plugins/screenwriting/skills/sw-dialogue/SKILL.md",
+          "sha": "c2c01466f83b7136a741d22dcdbebb43788618f9"
+        },
+        {
+          "path": "plugins/screenwriting/skills/sw-dialogue/reference.md",
+          "sha": "24cd108ed626089ca2c23531cf09bebc4317c50d"
+        }
+      ],
+      "execution": "No script execution or external service without separate approval.",
+      "reason": "Upstream NOTICE excludes third-party quotations and translations from MIT; read source directly, do not mirror quoted works. Individual audit not fully verified for scene-craft and character-conflict."
+    }
   ]
 }

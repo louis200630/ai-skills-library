@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "skills": [
     {
       "name": "find-skills",
@@ -977,6 +977,740 @@
       "execution": "No script execution or external service without separate approval.",
       "version": "4.13.1",
       "security": "public audit 1 pass / 2 warns; no launcher, hooks, binaries or scripts archived"
+    },
+    {
+      "name": "web-design-guidelines",
+      "source": "vercel-labs/agent-skills",
+      "source_commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "source_tree": "77010fc5aba378d5e2d9b07e6c00385b112b5dad",
+      "status": "available-manual-read",
+      "entrypoint": "skills/web-design-guidelines/SKILL.md",
+      "version": "1.1.0",
+      "license": "MIT (stated in upstream README; repository has no LICENSE file) - see licenses/vercel-labs-agent-skills-NOTICE.md",
+      "execution": "No scripts. Guidelines bundled in references/command.md (pinned upstream snapshot); do not fetch rules from the network.",
+      "files": [
+        {
+          "source_path": "skills/web-design-guidelines/SKILL.md",
+          "path": "skills/web-design-guidelines/SKILL.md",
+          "source_blob": "6e67f6e080d104973fe89a7903464c74d980edca",
+          "local_blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+        },
+        {
+          "source_path": "skills/web-design-guidelines/references/command.md",
+          "path": "skills/web-design-guidelines/references/command.md",
+          "source_blob": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5",
+          "local_blob": "3eb3a212b7b89493922ea418489d4c6f67ae8bd5"
+        }
+      ]
+    },
+    {
+      "name": "ui-ux-pro-max",
+      "source": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "source_commit": "eceaaca451febd5d6928f7edde90809ad20d7831",
+      "source_tree": "3243f51efaadaa121e453985781b4d809416d60d",
+      "status": "available-manual-read",
+      "entrypoint": "skills/ui-ux-pro-max/SKILL.md",
+      "license": "MIT - licenses/nextlevelbuilder-LICENSE",
+      "execution": "scripts/search.py and companions are local Python 3 (stdlib only, offline); not runtime tested here; separate approval required before running. Manual alternative: read data/*.csv directly.",
+      "files": [
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/SKILL.md",
+          "path": "skills/ui-ux-pro-max/SKILL.md",
+          "source_blob": "64366d50b96911a3d9f29d898371fa4b29d28c3e",
+          "local_blob": "64366d50b96911a3d9f29d898371fa4b29d28c3e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/app-interface.csv",
+          "path": "skills/ui-ux-pro-max/data/app-interface.csv",
+          "source_blob": "95e328c807a23be02c9c32c736d0fa19109c6076",
+          "local_blob": "95e328c807a23be02c9c32c736d0fa19109c6076"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/catalog-summary.json",
+          "path": "skills/ui-ux-pro-max/data/catalog-summary.json",
+          "source_blob": "3ce6510fdc6575335951233bd9387ca2d7c17f3d",
+          "local_blob": "3ce6510fdc6575335951233bd9387ca2d7c17f3d"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/charts.csv",
+          "path": "skills/ui-ux-pro-max/data/charts.csv",
+          "source_blob": "f1fafd7cf16093a7cf496e0de39ff4982932636b",
+          "local_blob": "f1fafd7cf16093a7cf496e0de39ff4982932636b"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/colors.csv",
+          "path": "skills/ui-ux-pro-max/data/colors.csv",
+          "source_blob": "316d3c36d349f6702f4cd071356c14edd14610b9",
+          "local_blob": "316d3c36d349f6702f4cd071356c14edd14610b9"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/data-provenance.json",
+          "path": "skills/ui-ux-pro-max/data/data-provenance.json",
+          "source_blob": "906ac0224f1e3f2c40e2570df68c072921dd9626",
+          "local_blob": "906ac0224f1e3f2c40e2570df68c072921dd9626"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/google-font-licenses.json",
+          "path": "skills/ui-ux-pro-max/data/google-font-licenses.json",
+          "source_blob": "3ac2c34e80665bc902e265c52ab6c27b1654524c",
+          "local_blob": "3ac2c34e80665bc902e265c52ab6c27b1654524c"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/google-fonts.csv",
+          "path": "skills/ui-ux-pro-max/data/google-fonts.csv",
+          "source_blob": "d7f87e3e0159b1caba083b9954793d9852256aa0",
+          "local_blob": "d7f87e3e0159b1caba083b9954793d9852256aa0"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/icons.csv",
+          "path": "skills/ui-ux-pro-max/data/icons.csv",
+          "source_blob": "cfc3f1eccd7e5aee15d8d70f86d8fa17ba737958",
+          "local_blob": "cfc3f1eccd7e5aee15d8d70f86d8fa17ba737958"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/landing.csv",
+          "path": "skills/ui-ux-pro-max/data/landing.csv",
+          "source_blob": "34858160aa2789c49dca274d48bb116d51dd3f0a",
+          "local_blob": "34858160aa2789c49dca274d48bb116d51dd3f0a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/motion.csv",
+          "path": "skills/ui-ux-pro-max/data/motion.csv",
+          "source_blob": "509176bc24a965e7b04de67dbf9894fbb72e0a7e",
+          "local_blob": "509176bc24a965e7b04de67dbf9894fbb72e0a7e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+          "path": "skills/ui-ux-pro-max/data/phosphor-icons-upstream.json",
+          "source_blob": "ec1d76b8117ccbfdce5df214bf0d993e41a75318",
+          "local_blob": "ec1d76b8117ccbfdce5df214bf0d993e41a75318"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/products.csv",
+          "path": "skills/ui-ux-pro-max/data/products.csv",
+          "source_blob": "3027460b7fed97c978bd5157cafe945de37a296a",
+          "local_blob": "3027460b7fed97c978bd5157cafe945de37a296a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/react-performance.csv",
+          "path": "skills/ui-ux-pro-max/data/react-performance.csv",
+          "source_blob": "425a8e76c6b3bae40e8c633ffbf7ad6222c9f73a",
+          "local_blob": "425a8e76c6b3bae40e8c633ffbf7ad6222c9f73a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/angular.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/angular.csv",
+          "source_blob": "5a1878dbee2b3c55c6468cbb18699b84d1a8c4d2",
+          "local_blob": "5a1878dbee2b3c55c6468cbb18699b84d1a8c4d2"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/astro.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/astro.csv",
+          "source_blob": "1fd2492420b20a0b311295ab883597fadb8245a6",
+          "local_blob": "1fd2492420b20a0b311295ab883597fadb8245a6"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/avalonia.csv",
+          "source_blob": "c67f4117105865587eda9020c57d8c209f3a929a",
+          "local_blob": "c67f4117105865587eda9020c57d8c209f3a929a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/flutter.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/flutter.csv",
+          "source_blob": "731805c4076bd9f2755ca4bd7def5be6f6df7e9c",
+          "local_blob": "731805c4076bd9f2755ca4bd7def5be6f6df7e9c"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/html-tailwind.csv",
+          "source_blob": "9089eb0fc821ff0c8d135f8ee503be345e8fcb84",
+          "local_blob": "9089eb0fc821ff0c8d135f8ee503be345e8fcb84"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/javafx.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/javafx.csv",
+          "source_blob": "744bd80f437f12bfb5bb9c84630a58022604675a",
+          "local_blob": "744bd80f437f12bfb5bb9c84630a58022604675a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/jetpack-compose.csv",
+          "source_blob": "8daa0b8f9a2ca3f0f1711664d9d677cd1c38dd9e",
+          "local_blob": "8daa0b8f9a2ca3f0f1711664d9d677cd1c38dd9e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/laravel.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/laravel.csv",
+          "source_blob": "ed11b0fba457e02857f996d1542fb0b8e1271756",
+          "local_blob": "ed11b0fba457e02857f996d1542fb0b8e1271756"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/nextjs.csv",
+          "source_blob": "acdaf097dff26ba0d3b22ab4544bf6169c87afd4",
+          "local_blob": "acdaf097dff26ba0d3b22ab4544bf6169c87afd4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/nuxt-ui.csv",
+          "source_blob": "f6b8000e106aaf421a61da45134e35c8f03e18c6",
+          "local_blob": "f6b8000e106aaf421a61da45134e35c8f03e18c6"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/nuxtjs.csv",
+          "source_blob": "ceab9cf3358d2788af0bd7dc14cb3fab769740d0",
+          "local_blob": "ceab9cf3358d2788af0bd7dc14cb3fab769740d0"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/pyside6-qss.csv",
+          "source_blob": "8aec73cff5887e4dde02b7d1c9a49c65edb55f53",
+          "local_blob": "8aec73cff5887e4dde02b7d1c9a49c65edb55f53"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/react-native.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/react-native.csv",
+          "source_blob": "a5aea45dc1d0341b11ee42076a86db842d4d2a19",
+          "local_blob": "a5aea45dc1d0341b11ee42076a86db842d4d2a19"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/react.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/react.csv",
+          "source_blob": "fe8f001e695a978733449e04e99d7135af0f1bf3",
+          "local_blob": "fe8f001e695a978733449e04e99d7135af0f1bf3"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/shadcn.csv",
+          "source_blob": "0e8bedf3084e7a40d6310bcd3011c437efcb1700",
+          "local_blob": "0e8bedf3084e7a40d6310bcd3011c437efcb1700"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/svelte.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/svelte.csv",
+          "source_blob": "51684fe70448e15333cd16207db7da8aea0508e6",
+          "local_blob": "51684fe70448e15333cd16207db7da8aea0508e6"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/swiftui.csv",
+          "source_blob": "ea9b95e8922e663b2adf27a7346e2c2f44c7a215",
+          "local_blob": "ea9b95e8922e663b2adf27a7346e2c2f44c7a215"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/threejs.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/threejs.csv",
+          "source_blob": "f62286320038beabbdc5e11e07ca2818d8e959a4",
+          "local_blob": "f62286320038beabbdc5e11e07ca2818d8e959a4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/uno.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/uno.csv",
+          "source_blob": "9cab32326b4ad3a3cf43451a3c24553a41126cc1",
+          "local_blob": "9cab32326b4ad3a3cf43451a3c24553a41126cc1"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/uwp.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/uwp.csv",
+          "source_blob": "04a84ea092a7657fef11e5daa97982be52dc6f59",
+          "local_blob": "04a84ea092a7657fef11e5daa97982be52dc6f59"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/vue.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/vue.csv",
+          "source_blob": "83997c515775170f22b638635aae0a67a46dfc87",
+          "local_blob": "83997c515775170f22b638635aae0a67a46dfc87"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/winui.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/winui.csv",
+          "source_blob": "107ecead11728a83ec0ea10d815a9d1f43a35792",
+          "local_blob": "107ecead11728a83ec0ea10d815a9d1f43a35792"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/stacks/wpf.csv",
+          "path": "skills/ui-ux-pro-max/data/stacks/wpf.csv",
+          "source_blob": "4e88d6750833a74f85ba487cf2b8f4ff6ebd2f4a",
+          "local_blob": "4e88d6750833a74f85ba487cf2b8f4ff6ebd2f4a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/styles.csv",
+          "path": "skills/ui-ux-pro-max/data/styles.csv",
+          "source_blob": "7ed18d6ef06557b9a6f2285b87b458fd71e4722f",
+          "local_blob": "7ed18d6ef06557b9a6f2285b87b458fd71e4722f"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/typography.csv",
+          "path": "skills/ui-ux-pro-max/data/typography.csv",
+          "source_blob": "70d107d107de30150863c965767320ec33ef29ad",
+          "local_blob": "70d107d107de30150863c965767320ec33ef29ad"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/ui-reasoning.csv",
+          "path": "skills/ui-ux-pro-max/data/ui-reasoning.csv",
+          "source_blob": "d29b5be1be8cbbd57e0f379b8f29febf3850c03b",
+          "local_blob": "d29b5be1be8cbbd57e0f379b8f29febf3850c03b"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/data/ux-guidelines.csv",
+          "path": "skills/ui-ux-pro-max/data/ux-guidelines.csv",
+          "source_blob": "5c03eb6c1edee94b02aabdffb5c705b583778ad5",
+          "local_blob": "5c03eb6c1edee94b02aabdffb5c705b583778ad5"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/references/pro-rules.md",
+          "path": "skills/ui-ux-pro-max/references/pro-rules.md",
+          "source_blob": "b2ce233287e37ec9ca13476c4014b922e9d5a0e9",
+          "local_blob": "b2ce233287e37ec9ca13476c4014b922e9d5a0e9"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/references/quick-reference.md",
+          "path": "skills/ui-ux-pro-max/references/quick-reference.md",
+          "source_blob": "1f275503013b8ff829506c7de2dcea033667d83a",
+          "local_blob": "1f275503013b8ff829506c7de2dcea033667d83a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/core.py",
+          "path": "skills/ui-ux-pro-max/scripts/core.py",
+          "source_blob": "e57a6908e4f1bf4961e9dab1eb1102b85588bec4",
+          "local_blob": "e57a6908e4f1bf4961e9dab1eb1102b85588bec4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/design_system.py",
+          "path": "skills/ui-ux-pro-max/scripts/design_system.py",
+          "source_blob": "5f67ebea27e4d9ad93065a592d97de475b392db5",
+          "local_blob": "5f67ebea27e4d9ad93065a592d97de475b392db5"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/preview.py",
+          "path": "skills/ui-ux-pro-max/scripts/preview.py",
+          "source_blob": "796870d616d70c0c59c025966848b43a0af655dc",
+          "local_blob": "796870d616d70c0c59c025966848b43a0af655dc"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+          "path": "skills/ui-ux-pro-max/scripts/reasoning_contract.py",
+          "source_blob": "63652a666b130c249ea1e2954316f1ac8a5a73d5",
+          "local_blob": "63652a666b130c249ea1e2954316f1ac8a5a73d5"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/search.py",
+          "path": "skills/ui-ux-pro-max/scripts/search.py",
+          "source_blob": "8aa2f296317c8eb884bcc8f30576dc5ff1d2de4f",
+          "local_blob": "8aa2f296317c8eb884bcc8f30576dc5ff1d2de4f"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-api.json",
+          "source_blob": "eacf1bb4559875808247df711376e8cc47c4f7c4",
+          "local_blob": "eacf1bb4559875808247df711376e8cc47c4f7c4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-catalog.json",
+          "source_blob": "4eb89d4d3312b670ef70d44563bf2ffd5cf814bb",
+          "local_blob": "4eb89d4d3312b670ef70d44563bf2ffd5cf814bb"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv",
+          "source_blob": "83279e0f218e9725b8a14486a558fa10ff134949",
+          "local_blob": "83279e0f218e9725b8a14486a558fa10ff134949"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-metadata.json",
+          "source_blob": "43edcbec14c4a5e68d373eda8466c235f2ee7e9b",
+          "local_blob": "43edcbec14c4a5e68d373eda8466c235f2ee7e9b"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-overrides.json",
+          "source_blob": "162fd1830b08dc1a7b8b891f92f16dbb8b7015f2",
+          "local_blob": "162fd1830b08dc1a7b8b891f92f16dbb8b7015f2"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv",
+          "source_blob": "3171bfc7a0a6b3b36745b4f7f0c7743f0afad953",
+          "local_blob": "3171bfc7a0a6b3b36745b4f7f0c7743f0afad953"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-core.json",
+          "source_blob": "be0edd337f2c731af41b8a745d37089172c5dc60",
+          "local_blob": "be0edd337f2c731af41b8a745d37089172c5dc60"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-package.json",
+          "source_blob": "ad9e6ef4b835e65a6c0bd0ad9d11f0517fd718c1",
+          "local_blob": "ad9e6ef4b835e65a6c0bd0ad9d11f0517fd718c1"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-exports.json",
+          "source_blob": "4a0b4587ce9876acac1904831ea774bbf8c69edf",
+          "local_blob": "4a0b4587ce9876acac1904831ea774bbf8c69edf"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/catalogs/phosphor-react-package.json",
+          "source_blob": "a0db183da61e63f3a8f9e3fbfba7405144f41c1e",
+          "local_blob": "a0db183da61e63f3a8f9e3fbfba7405144f41c1e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-baseline.json",
+          "source_blob": "0894a44cc154a01d3b2d624a66c30e7ac3e1a3d5",
+          "local_blob": "0894a44cc154a01d3b2d624a66c30e7ac3e1a3d5"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-cases.json",
+          "source_blob": "f99dceadb20c550df29dad4a77ec19dc2dba4654",
+          "local_blob": "f99dceadb20c550df29dad4a77ec19dc2dba4654"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+          "path": "skills/ui-ux-pro-max/scripts/tests/fixtures/relevance-thresholds.json",
+          "source_blob": "9bdde5412c840ecf4d0ac0a1f6965c4e221c390b",
+          "local_blob": "9bdde5412c840ecf4d0ac0a1f6965c4e221c390b"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_ambient_motion.py",
+          "source_blob": "0f0a61d684ff83c6dda2a31804245d0da8d828e4",
+          "local_blob": "0f0a61d684ff83c6dda2a31804245d0da8d828e4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_ansi_display_width.py",
+          "source_blob": "832e55420645acc37f21271b274dc711755d3508",
+          "local_blob": "832e55420645acc37f21271b274dc711755d3508"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_catalog_refresh.py",
+          "source_blob": "8379cc3a224bb9f3dca2a3ebd561cd92b7e05ae4",
+          "local_blob": "8379cc3a224bb9f3dca2a3ebd561cd92b7e05ae4"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_catalog_summary_line_endings.py",
+          "source_blob": "056c8e5e7d8ba69c87c31c8ad7bcd32ca3d7223c",
+          "local_blob": "056c8e5e7d8ba69c87c31c8ad7bcd32ca3d7223c"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_cjk_search_aliases.py",
+          "source_blob": "c83c70378853bbfa4d4c0f4a5e46c0a89b59174a",
+          "local_blob": "c83c70378853bbfa4d4c0f4a5e46c0a89b59174a"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_core.py",
+          "source_blob": "8e934bc3f167b39cb144298c5b0125c51e76f266",
+          "local_blob": "8e934bc3f167b39cb144298c5b0125c51e76f266"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_core_data_quality.py",
+          "source_blob": "6d36c79b1f9f8c68c4b02f86a09c5e5f9ba410fe",
+          "local_blob": "6d36c79b1f9f8c68c4b02f86a09c5e5f9ba410fe"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_data_contracts.py",
+          "source_blob": "efff02b30f2aaf58d68a8270004098796de826e8",
+          "local_blob": "efff02b30f2aaf58d68a8270004098796de826e8"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_design_system_mode.py",
+          "source_blob": "c53972a068921c38b460160955dd9818579dc4d7",
+          "local_blob": "c53972a068921c38b460160955dd9818579dc4d7"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_design_system_preview.py",
+          "source_blob": "219dddc1e12f92454e6273cecd98eb11967aecff",
+          "local_blob": "219dddc1e12f92454e6273cecd98eb11967aecff"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_design_system_stack.py",
+          "source_blob": "50f0080300b56f4891014d878edddb781b36d7de",
+          "local_blob": "50f0080300b56f4891014d878edddb781b36d7de"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_design_system_tokens.py",
+          "source_blob": "d2724de3c20353afe918cb5b0c9e25e3e857355d",
+          "local_blob": "d2724de3c20353afe918cb5b0c9e25e3e857355d"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_detect_page_type.py",
+          "source_blob": "5032c8cb5ef1e64d76d306efaa12f269e557ed0c",
+          "local_blob": "5032c8cb5ef1e64d76d306efaa12f269e557ed0c"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_form_error_handling.py",
+          "source_blob": "1692ac3f27286fd885183bbd336c263df1860fbd",
+          "local_blob": "1692ac3f27286fd885183bbd336c263df1860fbd"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_ime_composition.py",
+          "source_blob": "f388e724a975503ebc7d7208f85f500456fb67bd",
+          "local_blob": "f388e724a975503ebc7d7208f85f500456fb67bd"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_map_guidance.py",
+          "source_blob": "3fcce652960b6c00750eae83c91d71213eef0c96",
+          "local_blob": "3fcce652960b6c00750eae83c91d71213eef0c96"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_map_product_types.py",
+          "source_blob": "46e8547ec8bc7ba90f9940a49ea9cab80b59b751",
+          "local_blob": "46e8547ec8bc7ba90f9940a49ea9cab80b59b751"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_native_desktop_stack_freshness.py",
+          "source_blob": "79e07f4f5f9c88025506cb3d7bb5aad01dbbd339",
+          "local_blob": "79e07f4f5f9c88025506cb3d7bb5aad01dbbd339"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_relevance_evaluator.py",
+          "source_blob": "ed158e2d4e39a342090b29435dee25bcf5c4444f",
+          "local_blob": "ed158e2d4e39a342090b29435dee25bcf5c4444f"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_rtl_support.py",
+          "source_blob": "91f3967261d5127437a6b4acbf54c09e567e424e",
+          "local_blob": "91f3967261d5127437a6b4acbf54c09e567e424e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_search_cli_options.py",
+          "source_blob": "42b81360642bfbb87772782a97b72266d18c351f",
+          "local_blob": "42b81360642bfbb87772782a97b72266d18c351f"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_skill_script_paths.py",
+          "source_blob": "36514964d7ea6edcadc169e0d713c18b1cc0bb09",
+          "local_blob": "36514964d7ea6edcadc169e0d713c18b1cc0bb09"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_style_taxonomy.py",
+          "source_blob": "d04913bb025aa5bbce7da31aa0869cb3550b5c99",
+          "local_blob": "d04913bb025aa5bbce7da31aa0869cb3550b5c99"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_text_layout_resilience.py",
+          "source_blob": "8db3b873f958b93906abb8f4e4d6ef75a344c76e",
+          "local_blob": "8db3b873f958b93906abb8f4e4d6ef75a344c76e"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+          "path": "skills/ui-ux-pro-max/scripts/tests/test_web_stack_freshness.py",
+          "source_blob": "434c89b7c2aab7db6623415b1280486df1a91133",
+          "local_blob": "434c89b7c2aab7db6623415b1280486df1a91133"
+        },
+        {
+          "source_path": ".claude/skills/ui-ux-pro-max/scripts/validate_data.py",
+          "path": "skills/ui-ux-pro-max/scripts/validate_data.py",
+          "source_blob": "52fb33287cc1d47ada6be124afd29281a3d465c0",
+          "local_blob": "52fb33287cc1d47ada6be124afd29281a3d465c0"
+        }
+      ]
+    },
+    {
+      "name": "taste-skill",
+      "source": "Leonxlnx/taste-skill",
+      "source_commit": "952435f63acece7d2fcb4b4d3c1786c1c43603e0",
+      "source_tree": "3dcd3ba8e7a8f0e6722257c7fdfc2df08afaac2d",
+      "status": "partial-manual-reference",
+      "entrypoint": "skills/taste-skill/SKILL.md",
+      "install_name": "design-taste-frontend",
+      "version": "2.5.1",
+      "license": "MIT - licenses/taste-skill-LICENSE",
+      "excluded": {
+        "assets/": "1594 files, 38 MB (svg/js/css/html/images) - fetch from the pinned commit only with approval",
+        "scripts/": "12 files incl. gate.mjs checker (Node 22+, Chrome) - not archived, not run"
+      },
+      "execution": "Upstream declares a Stop hook running scripts/gate.mjs; hooks, scripts and asset copying are NOT enabled. Read skills/taste-skill/LOCAL-USAGE.md first.",
+      "files": [
+        {
+          "source_path": "skills/taste-skill/SKILL.md",
+          "path": "skills/taste-skill/SKILL.md",
+          "source_blob": "7dc7a9fed097364515581a28ec45ef955620eede",
+          "local_blob": "7dc7a9fed097364515581a28ec45ef955620eede"
+        },
+        {
+          "source_path": "skills/taste-skill/library/palettes.json",
+          "path": "skills/taste-skill/library/palettes.json",
+          "source_blob": "e1177973fa94e8d9d6f755455ea20ca507362d4b",
+          "local_blob": "e1177973fa94e8d9d6f755455ea20ca507362d4b"
+        },
+        {
+          "source_path": "skills/taste-skill/library/type.json",
+          "path": "skills/taste-skill/library/type.json",
+          "source_blob": "9f90521536d4222ed76f25bef32a45d1b1e7b955",
+          "local_blob": "9f90521536d4222ed76f25bef32a45d1b1e7b955"
+        },
+        {
+          "source_path": "skills/taste-skill/references/backgrounds.md",
+          "path": "skills/taste-skill/references/backgrounds.md",
+          "source_blob": "f6f3078cff53d6c67bdb7f02cf5b10da689aed20",
+          "local_blob": "f6f3078cff53d6c67bdb7f02cf5b10da689aed20"
+        },
+        {
+          "source_path": "skills/taste-skill/references/cards.md",
+          "path": "skills/taste-skill/references/cards.md",
+          "source_blob": "ac987c792fb820f80dc4cd7c03ebcf988113165d",
+          "local_blob": "ac987c792fb820f80dc4cd7c03ebcf988113165d"
+        },
+        {
+          "source_path": "skills/taste-skill/references/copy-moves.md",
+          "path": "skills/taste-skill/references/copy-moves.md",
+          "source_blob": "1394ff936afda8d08fa7071c7b66b7351c390c6f",
+          "local_blob": "1394ff936afda8d08fa7071c7b66b7351c390c6f"
+        },
+        {
+          "source_path": "skills/taste-skill/references/copy-registers.md",
+          "path": "skills/taste-skill/references/copy-registers.md",
+          "source_blob": "88c5bc0794557b555253aa7c8846b41d04614bf2",
+          "local_blob": "88c5bc0794557b555253aa7c8846b41d04614bf2"
+        },
+        {
+          "source_path": "skills/taste-skill/references/copy-tells.md",
+          "path": "skills/taste-skill/references/copy-tells.md",
+          "source_blob": "64ec4e4a5d587246316ded08d23158f1b9fb1c2e",
+          "local_blob": "64ec4e4a5d587246316ded08d23158f1b9fb1c2e"
+        },
+        {
+          "source_path": "skills/taste-skill/references/copy-voice.md",
+          "path": "skills/taste-skill/references/copy-voice.md",
+          "source_blob": "5c55910f305611c3c639528d5b85a4f6cdb6e18a",
+          "local_blob": "5c55910f305611c3c639528d5b85a4f6cdb6e18a"
+        },
+        {
+          "source_path": "skills/taste-skill/references/copy.md",
+          "path": "skills/taste-skill/references/copy.md",
+          "source_blob": "e6321d861559951f5cf95218de38b1f8c48da7c8",
+          "local_blob": "e6321d861559951f5cf95218de38b1f8c48da7c8"
+        },
+        {
+          "source_path": "skills/taste-skill/references/diagrams.md",
+          "path": "skills/taste-skill/references/diagrams.md",
+          "source_blob": "07213a224ea3ed0654e673d0dcaee97a8dcdd31b",
+          "local_blob": "07213a224ea3ed0654e673d0dcaee97a8dcdd31b"
+        },
+        {
+          "source_path": "skills/taste-skill/references/effects-creative.md",
+          "path": "skills/taste-skill/references/effects-creative.md",
+          "source_blob": "6ffa4429ca7f3f18fb349d8fb1351503409e6b2b",
+          "local_blob": "6ffa4429ca7f3f18fb349d8fb1351503409e6b2b"
+        },
+        {
+          "source_path": "skills/taste-skill/references/effects-objects.md",
+          "path": "skills/taste-skill/references/effects-objects.md",
+          "source_blob": "1c2ed92bb3418ad38ae9a84de95254794c666eb8",
+          "local_blob": "1c2ed92bb3418ad38ae9a84de95254794c666eb8"
+        },
+        {
+          "source_path": "skills/taste-skill/references/effects-usage.md",
+          "path": "skills/taste-skill/references/effects-usage.md",
+          "source_blob": "9feeb6aa531dc475074d1c89abc0d8e74985986f",
+          "local_blob": "9feeb6aa531dc475074d1c89abc0d8e74985986f"
+        },
+        {
+          "source_path": "skills/taste-skill/references/gate.md",
+          "path": "skills/taste-skill/references/gate.md",
+          "source_blob": "ed904187f752f76040e778100ac7da50fbd90bb9",
+          "local_blob": "ed904187f752f76040e778100ac7da50fbd90bb9"
+        },
+        {
+          "source_path": "skills/taste-skill/references/icons.md",
+          "path": "skills/taste-skill/references/icons.md",
+          "source_blob": "fa7b0aba301b276238b6531aa98e694df29f90d7",
+          "local_blob": "fa7b0aba301b276238b6531aa98e694df29f90d7"
+        },
+        {
+          "source_path": "skills/taste-skill/references/layout-v4.md",
+          "path": "skills/taste-skill/references/layout-v4.md",
+          "source_blob": "a25f13b6fd5ce2ebe1ddc4d8d9b8b2a932adf257",
+          "local_blob": "a25f13b6fd5ce2ebe1ddc4d8d9b8b2a932adf257"
+        },
+        {
+          "source_path": "skills/taste-skill/references/moments.md",
+          "path": "skills/taste-skill/references/moments.md",
+          "source_blob": "b5ae1a090be4f28ec85d2d9b16ec3e64968d1c7c",
+          "local_blob": "b5ae1a090be4f28ec85d2d9b16ec3e64968d1c7c"
+        },
+        {
+          "source_path": "skills/taste-skill/references/motion.md",
+          "path": "skills/taste-skill/references/motion.md",
+          "source_blob": "91ba26931f8c382f2c01504e1276f89d209c94ee",
+          "local_blob": "91ba26931f8c382f2c01504e1276f89d209c94ee"
+        },
+        {
+          "source_path": "skills/taste-skill/references/perf.md",
+          "path": "skills/taste-skill/references/perf.md",
+          "source_blob": "675fede76b0990363293fc2aa3f1c9b63fa3214d",
+          "local_blob": "675fede76b0990363293fc2aa3f1c9b63fa3214d"
+        },
+        {
+          "source_path": "skills/taste-skill/references/photos.md",
+          "path": "skills/taste-skill/references/photos.md",
+          "source_blob": "5e8e3bedce8b2afddea88a637847b79260f47150",
+          "local_blob": "5e8e3bedce8b2afddea88a637847b79260f47150"
+        },
+        {
+          "source_path": "skills/taste-skill/references/scenes.md",
+          "path": "skills/taste-skill/references/scenes.md",
+          "source_blob": "ae8320d68d9bafc3a9ff741513cb4a1920b6997f",
+          "local_blob": "ae8320d68d9bafc3a9ff741513cb4a1920b6997f"
+        },
+        {
+          "source_path": "skills/taste-skill/references/sections-library.md",
+          "path": "skills/taste-skill/references/sections-library.md",
+          "source_blob": "1459b93fb75373cba11ecc6a48972772fb355ae9",
+          "local_blob": "1459b93fb75373cba11ecc6a48972772fb355ae9"
+        },
+        {
+          "source_path": "skills/taste-skill/references/sections.md",
+          "path": "skills/taste-skill/references/sections.md",
+          "source_blob": "7f0d11c1ff2df0d86ea1bdc6682ba98a92b0779c",
+          "local_blob": "7f0d11c1ff2df0d86ea1bdc6682ba98a92b0779c"
+        },
+        {
+          "source_path": "skills/taste-skill/references/system.md",
+          "path": "skills/taste-skill/references/system.md",
+          "source_blob": "f9b5c3ce4da9a32aab40c80e9313b5fbd14f81ba",
+          "local_blob": "f9b5c3ce4da9a32aab40c80e9313b5fbd14f81ba"
+        },
+        {
+          "source_path": null,
+          "path": "skills/taste-skill/LOCAL-USAGE.md",
+          "source_blob": null,
+          "local_blob": "695e0a3ee4daacc634248bcc9c019e5822ffe802",
+          "note": "local file, not from upstream"
+        }
+      ]
     }
   ],
   "licenses": [
@@ -988,7 +1722,10 @@
     "licenses/dylantarre-LICENSE",
     "licenses/fal-ai-LICENSE",
     "licenses/impeccable-LICENSE",
-    "licenses/impeccable-NOTICE.md"
+    "licenses/impeccable-NOTICE.md",
+    "licenses/vercel-labs-agent-skills-NOTICE.md",
+    "licenses/nextlevelbuilder-LICENSE",
+    "licenses/taste-skill-LICENSE"
   ],
   "candidates": [
     {

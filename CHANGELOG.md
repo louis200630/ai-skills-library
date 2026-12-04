@@ -5,3 +5,6 @@ Imported find-skills, nine game-development skills and pixel-art-sprites with up
 
 ## 2026-12-03 — Direction and UI expansion
 Added camera-systems, level-design, audio-design, animation-principles, filmmaker, cinematography (theory-only), and impeccable 4.13.1 (partial manual reference archive). Added four screenwriting upstream-only candidates due to NOTICE and incomplete individual verification. Verified imported source blobs against recorded upstream trees. No scripts or external services executed; no runtime tests. Added cross-project design collection.
+
+## 2026-12-04 — UI and web design additions
+Added web-design-guidelines (vercel-labs/agent-skills 5a37a63, MIT per README), ui-ux-pro-max (nextlevelbuilder/ui-ux-pro-max-skill eceaaca, MIT) and taste-skill 2.5.1 (Leonxlnx/taste-skill 952435f, MIT; partial text archive without assets/ and scripts/, hook not enabled). All copied blobs verified against upstream. Excluded sleek-design-mobile-apps (requires paid Sleek Pro API key). No scripts executed, no runtime tests. Updated design collection and agent rules.

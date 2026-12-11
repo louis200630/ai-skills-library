@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "skills": [
     {
       "name": "find-skills",
@@ -299,6 +299,10 @@
     {
       "name": "pixel-art-sprites",
       "source": "omer-metin/skills-for-antigravity",
+      "verified_upstream_ref": "e8dcf4e8737921a10088bd5c9eb65e81f74c051f",
+      "last_verified": "2026-12-11",
+      "license": "Apache-2.0",
+      "license_path": "licenses/omer-metin-LICENSE",
       "files": [
         {
           "source_path": "skills/pixel-art-sprites/SKILL.md",

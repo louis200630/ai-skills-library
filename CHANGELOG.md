@@ -8,3 +8,6 @@ Added camera-systems, level-design, audio-design, animation-principles, filmmake
 
 ## 2026-12-04 — UI and web design additions
 Added web-design-guidelines (vercel-labs/agent-skills 5a37a63, MIT per README), ui-ux-pro-max (nextlevelbuilder/ui-ux-pro-max-skill eceaaca, MIT) and taste-skill 2.5.1 (Leonxlnx/taste-skill 952435f, MIT; partial text archive without assets/ and scripts/, hook not enabled). All copied blobs verified against upstream. Excluded sleek-design-mobile-apps (requires paid Sleek Pro API key). No scripts executed, no runtime tests. Updated design collection and agent rules.
+
+## 2026-12-11 — Pixel Art Sprites verification
+Rechecked the existing `pixel-art-sprites` entry against `omer-metin/skills-for-antigravity@e8dcf4e`: all four Markdown files and the archived Apache-2.0 license match upstream. Validated the skill bundle for personal Skills import. This repository remains a reusable reference archive; it does not install or run the skill. No duplicate files or sprite-rendering test.

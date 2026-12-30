@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "updated": "2026-12-30",
+  "scope": "技術參考、選型與整合評估；獨立於根目錄 AI Skills registry",
+  "status_notes": {
+    "priority-research": "優先研究，不代表已安裝",
+    "planned-reference": "未來擴充參考，不代表已安裝",
+    "deferred-alternative": "有明確需求才重新評估",
+    "out-of-scope": "目前不適用，保留紀錄以免重複調查",
+    "baseline-planned": "已有開發方向，尚未在本次查驗安裝",
+    "approved-for-test": "經使用者批准可在指定測試環境驗證",
+    "adopted": "實際專案依賴與測試紀錄均可驗證",
+    "retired": "停用仍保留歷史"
+  },
+  "sources": [
+    {
+      "type": "social-discovery",
+      "url": "https://www.instagram.com/reel/DhiY31Mqxnt/",
+      "author": "emricbuilds",
+      "reviewed_at": "2026-12-30",
+      "note": "公開貼文說明點名五個專案；其他五個未公開具體名稱，不猜測或收錄。此為發現來源，技術能力以官方文件為準。"
+    }
+  ],
+  "items": [
+    {
+      "id": "effekseer",
+      "name": "Effekseer",
+      "category": "visual-effects",
+      "status": "priority-research",
+      "priority": "high",
+      "fit": 5,
+      "source": "https://github.com/effekseer/Effekseer",
+      "docs": "https://effekseer.github.io/zh-tw/",
+      "web_sources": [
+        "https://github.com/effekseer/EffekseerForWebGL",
+        "https://github.com/effekseer/EffekseerForWeb"
+      ],
+      "reviewed_readme_blobs": {
+        "effekseer/Effekseer": "c667b8fee6bd57978dd937a63d444ab1653315f8",
+        "effekseer/EffekseerForWebGL": "6fb41a48937b7dee15cdc8edcf181a42844d6b40",
+        "effekseer/EffekseerForWeb": "e59c6fe3b6f66598bdb4e7eced558d0cd5d87aec"
+      },
+      "stage": "場景、美術與遊戲回饋",
+      "assessment": "粒子特效編輯器，可輸出2D動畫或透過Web runtime呈現；WebGL舊版有Three.js整合範例，新版EffekseerForWeb支援WebGL/WebGPU，須擇定經驗證的release。",
+      "trpg_use": [
+        "骰子結果回饋",
+        "灰塵、煙霧、火光",
+        "劇情異象與技能演出"
+      ],
+      "next_action": "先用原創單一特效驗證現有渲染器、深度與透明度、裝置效能、資源清理；必要時比較只使用Three.js原生粒子及2D sprite方案。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "recast-navigation",
+      "name": "Recast Navigation / recast-navigation-js",
+      "category": "npc-navigation",
+      "status": "planned-reference",
+      "priority": "high",
+      "fit": 4,
+      "source": "https://github.com/recastnavigation/recastnavigation",
+      "docs": "https://recast-navigation-js.isaacmason.com/docs",
+      "web_sources": [
+        "https://github.com/isaac-mason/recast-navigation-js"
+      ],
+      "reviewed_readme_blobs": {
+        "recastnavigation/recastnavigation": "db009aa985fbc7b9ef7a6d09bb3abc2eb8593662",
+        "isaac-mason/recast-navigation-js": "c26ce815bf577d70679de275741fa852aa9ce047"
+      },
+      "stage": "NPC行為與探索擴充",
+      "assessment": "導航網格、尋路、人群運動；JS/WASM版具Three.js輔助套件。複雜場景再導入，簡單格狀2D地圖優先採用A*或預設路徑。",
+      "trpg_use": [
+        "NPC自主移動",
+        "日程移動",
+        "繞過障礙與多人移動"
+      ],
+      "next_action": "在獨立測試場景驗證NavMesh生成、地圖座標映射、NPC到達目標、動態阻礙、窄道及無路徑的退化處理；比較簡單A*。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "jolt-physics",
+      "name": "Jolt Physics / JoltPhysics.js",
+      "category": "physics",
+      "status": "deferred-alternative",
+      "priority": "low",
+      "fit": 3,
+      "source": "https://github.com/jrouwe/JoltPhysics",
+      "docs": "https://github.com/jrouwe/JoltPhysics.js",
+      "web_sources": [
+        "https://github.com/jrouwe/JoltPhysics.js"
+      ],
+      "reviewed_readme_blobs": {
+        "jrouwe/JoltPhysics.js": "a5fa55aa877f00661d21e2dff727a07569bb24ce"
+      },
+      "stage": "既有物理引擎出現明確瓶頸時",
+      "assessment": "原生剛體物理引擎及JS/WASM移植，可做碰撞、重力、彈跳；與規劃中的Rapier 3D職責重疊，沒有目前更換理由。",
+      "trpg_use": [
+        "備用3D物理方案"
+      ],
+      "next_action": "只有在Rapier未通過已定義的驗收或效能目標時才展開基準比較，不同時接兩套物理引擎。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "terrain3d",
+      "name": "Terrain3D",
+      "category": "terrain",
+      "status": "out-of-scope",
+      "priority": "low",
+      "fit": 1,
+      "source": "https://github.com/TokisanGames/Terrain3D",
+      "docs": "https://terrain3d.readthedocs.io/",
+      "web_sources": [],
+      "reviewed_readme_blobs": {
+        "TokisanGames/Terrain3D": "86e9e00444a934f88a0ae82ac70f1a4bd052f90e"
+      },
+      "stage": "若另有Godot大型3D地形專案",
+      "assessment": "Godot 4地形擴充，與現行Three.js像素遊戲方向不合。",
+      "trpg_use": [],
+      "next_action": "無；不採用目前TRPG。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "voxel-tools",
+      "name": "Voxel Tools for Godot",
+      "category": "volumetric-terrain",
+      "status": "out-of-scope",
+      "priority": "low",
+      "fit": 1,
+      "source": "https://github.com/Zylann/godot_voxel",
+      "docs": "https://github.com/Zylann/godot_voxel",
+      "web_sources": [],
+      "reviewed_readme_blobs": {
+        "Zylann/godot_voxel": "b8eba3d282381d282a9ca0719461a35eea4396cf"
+      },
+      "stage": "若另有Godot可破壞體素地形專案",
+      "assessment": "Godot 4體素模組；3D voxel不是2D pixel art，會增加架構複雜度。",
+      "trpg_use": [],
+      "next_action": "無；不採用目前TRPG。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "threejs",
+      "name": "Three.js",
+      "category": "rendering",
+      "status": "baseline-planned",
+      "priority": "baseline",
+      "fit": null,
+      "source": "https://github.com/mrdoob/three.js",
+      "docs": "https://threejs.org/docs/",
+      "web_sources": [
+        "https://threejs.org/manual/"
+      ],
+      "reviewed_readme_blobs": {
+        "mrdoob/three.js": "7237aa514f305d2e3011a984673c07921076e2b6"
+      },
+      "stage": "既定的MVP渲染方向",
+      "assessment": "現有開發規劃中的網頁渲染函式庫，實際專案依賴版本需要另行查核。",
+      "trpg_use": [
+        "3D骰子渲染",
+        "像素場景、光影"
+      ],
+      "next_action": "需使用時先查TRPG專案package.json和lockfile，勿臆測安裝版本。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    },
+    {
+      "id": "rapier3d",
+      "name": "Rapier 3D",
+      "category": "physics",
+      "status": "baseline-planned",
+      "priority": "baseline",
+      "fit": null,
+      "source": "https://github.com/dimforge/rapier",
+      "docs": "https://rapier.rs/docs/user_guides/javascript/getting_started_js/",
+      "web_sources": [
+        "https://github.com/dimforge/rapier/tree/master/typescript"
+      ],
+      "reviewed_readme_blobs": {
+        "dimforge/rapier": "57a45c700893beae8a46dc61ef03600f932201ea"
+      },
+      "stage": "既定的MVP骰子物理方向",
+      "assessment": "網頁JS/WASM物理引擎，既定開發方向；實際專案依賴版本需要另行查核。",
+      "trpg_use": [
+        "骰子重力、碰撞與穩定停止"
+      ],
+      "next_action": "先查實際依賴與既有骰子實作，再評估碰撞、落地、結果判定、重複擲骰和手機操作。",
+      "reviewed_at": "2026-12-30",
+      "review_level": "upstream-readme-reviewed",
+      "license_review": "pending-before-adoption (including distribution package, dependencies and assets)",
+      "pinned_release": null,
+      "project_installation_verified": false,
+      "runtime_tested": false
+    }
+  ]
+}

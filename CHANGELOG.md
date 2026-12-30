@@ -11,3 +11,6 @@ Added web-design-guidelines (vercel-labs/agent-skills 5a37a63, MIT per README), 
 
 ## 2026-12-11 — Pixel Art Sprites verification
 Rechecked the existing `pixel-art-sprites` entry against `omer-metin/skills-for-antigravity@e8dcf4e`: all four Markdown files and the archived Apache-2.0 license match upstream. Validated the skill bundle for personal Skills import. This repository remains a reusable reference archive; it does not install or run the skill. No duplicate files or sprite-rendering test.
+
+## 2026-12-30 — Game development toolkits and AI Agent handoff
+Created a separate toolkit directory with README, machine-readable registry, maintenance guide, and handoff. Recorded seven technology references: Effekseer (priority research), Recast Navigation JS (future reference), Jolt Physics (deferred), Terrain3D and Voxel Tools (out of current scope), Three.js and Rapier 3D (planned baseline, installation unverified). Verified named tools against official README files; no runtime versions pinned, no full license/dependency audit, no scripts, binaries, dependencies or tests executed, no changes to trpg-web, and no change to the 21-entry AI Skills registry. Added discovery paths in root AGENTS/README, usage and TRPG collection; no scheduled automation.
